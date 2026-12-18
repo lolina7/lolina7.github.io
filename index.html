@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박정은 — 시각·웹 디자이너 포트폴리오 | VERMUE</title>
+<meta name="description" content="시각·웹 디자이너 박정은의 포트폴리오. 가상 뷰티 브랜드 VERMUE 아젤라익 클리어 라인 상세페이지 14컷, 시즌 캠페인, 해외 현지화(Amazon US · Qoo10 JP), SNS 에셋과 KTH 올레tv · 퓨처로봇 작업을 담았습니다.">
+<meta property="og:title" content="박정은 — 시각·웹 디자이너 포트폴리오 | VERMUE">
+<meta property="og:description" content="VERMUE 아젤라익 클리어 라인 상세페이지 14컷 · 시즌 캠페인 · Amazon US / Qoo10 JP 현지화 · SNS 에셋 · AI 워크플로">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero_ampoule.webp">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F5F1;
+  --sage:#7C8B6F;
+  --sage-deep:#5F6F54;
+  --sage-soft:#E8ECE1;
+  --ink:#1E221E;
+  --sub:#5D625C;
+  --card:#FFFFFF;
+  --line:rgba(30,34,30,.13);
+  --line-soft:rgba(30,34,30,.08);
+  --serif:'Noto Serif KR', 'Nanum Myeongjo', serif;
+  --sans:'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --latin:'Marcellus', 'Noto Serif KR', serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;letter-spacing:-.005em;
+  word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+body.lb-open{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer}
+::selection{background:var(--sage);color:#fff}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.wrap{width:min(1360px, 100% - 96px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:50;height:72px;
+  background:rgba(247,245,241,.82);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:background .3s ease,border-color .3s ease;
+}
+.site-header.scrolled{background:rgba(247,245,241,.95);border-bottom-color:var(--line)}
+.header-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:baseline;gap:14px;white-space:nowrap}
+.brand-logo{font-family:var(--latin);font-size:21px;letter-spacing:.15em;line-height:1}
+.brand-sub{font-size:12px;color:var(--sub);letter-spacing:.08em}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{position:relative;font-size:13px;letter-spacing:.02em;color:var(--sub);padding:6px 0;transition:color .2s ease}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--sage);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav .nav-cta{padding:8px 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);transition:background .2s ease,color .2s ease,border-color .2s ease}
+.nav .nav-cta::after{display:none}
+.nav .nav-cta:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.menu-btn{display:none;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%}
+.menu-btn svg{width:18px;height:18px}
+
+/* ---------- hero ---------- */
+.hero{padding:116px 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:72px;align-items:center}
+.hero-eyebrow{font-size:12px;font-weight:500;letter-spacing:.34em;color:var(--sage-deep);margin:0 0 28px}
+.hero-title{font-family:var(--latin);font-weight:400;font-size:clamp(64px,9vw,126px);line-height:.95;letter-spacing:.055em;margin:0 0 18px}
+.hero-sub{font-family:var(--serif);font-weight:500;font-size:clamp(21px,2.2vw,32px);color:var(--sage-deep);letter-spacing:-.01em;margin:0 0 30px;line-height:1.35}
+.hero-rule{width:88px;height:1px;background:var(--ink);opacity:.7;margin:0 0 30px}
+.hero-lead{font-family:var(--serif);font-weight:500;font-size:clamp(18px,1.65vw,23px);line-height:1.55;letter-spacing:-.015em;margin:0 0 14px}
+.hero-desc{font-size:15.5px;color:var(--sub);line-height:1.7;margin:0 0 44px}
+.hero-person{display:flex;align-items:center;gap:16px}
+.hero-person .name{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:-.01em;line-height:1.2}
+.hero-person .role{font-size:13px;color:var(--sub);letter-spacing:.08em;line-height:1.6;padding-left:16px;border-left:1px solid var(--line)}
+.hero-figure{position:relative;margin:0;justify-self:end;width:100%;max-width:432px}
+.hero-figure::before{content:"";position:absolute;inset:20px -20px -20px 20px;border:1px solid rgba(124,139,111,.4);z-index:-1}
+.hero-figure button{display:block;width:100%;cursor:zoom-in}
+.hero-figure img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#E9E5DC;box-shadow:0 34px 70px -34px rgba(30,34,30,.4)}
+.hero-figure figcaption{padding-top:14px;font-size:12.5px;color:var(--sub);letter-spacing:.02em;display:flex;justify-content:space-between;gap:12px}
+.hero-stats{margin-top:46px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:26px 32px 30px}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat:first-child{padding-left:0}
+.stat-num{display:block;font-family:var(--latin);font-size:46px;line-height:1;color:var(--sage-deep);letter-spacing:.02em}
+.stat-label{display:block;margin-top:12px;font-size:14.5px;font-weight:500}
+.stat-desc{display:block;margin-top:2px;font-size:12.5px;color:var(--sub);letter-spacing:.01em}
+
+/* ---------- sections ---------- */
+.section{padding:132px 0 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:24px;border-bottom:1px solid var(--ink);margin-bottom:56px}
+.sec-meta{display:flex;align-items:center;gap:14px}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.24em;color:var(--sage-deep);text-transform:uppercase;line-height:1.5}
+.sec-no{font-family:var(--latin);font-size:13px;color:var(--sage);letter-spacing:.1em}
+.sec-title{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,40px);line-height:1.32;letter-spacing:-.025em;margin:14px 0 0}
+.sec-title em{font-style:normal;color:var(--sage-deep)}
+.sec-lead{font-size:15.5px;color:var(--sub);line-height:1.75;margin:14px 0 0;max-width:760px}
+.sec-side{font-size:12px;color:var(--sage-deep);letter-spacing:.14em;white-space:nowrap;padding-bottom:6px}
+
+/* ---------- profile ---------- */
+.profile-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:64px;align-items:start}
+.profile-name{font-family:var(--serif);font-weight:600;font-size:clamp(40px,4.6vw,60px);line-height:1.15;letter-spacing:-.03em;margin:0 0 10px}
+.profile-en{font-family:var(--latin);font-size:18px;letter-spacing:.08em;color:var(--sub);margin:0 0 26px}
+.profile-rule{width:64px;height:1px;background:var(--ink);opacity:.55;margin:0 0 24px}
+.profile-affil{font-size:14.5px;color:var(--sub);line-height:1.85;margin:0}
+.profile-affil strong{color:var(--ink);font-weight:500}
+.profile-copy .p-lead{font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.8vw,24px);line-height:1.65;letter-spacing:-.015em;margin:0 0 22px}
+.profile-copy .p-body{font-size:15.5px;color:var(--sub);line-height:1.85;margin:0 0 16px}
+.profile-copy .p-body strong{color:var(--ink);font-weight:500}
+.dl{margin:54px 0 0;border-top:1px solid var(--ink)}
+.dl-row{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.dl-row dt{font-size:11.5px;font-weight:600;letter-spacing:.22em;color:var(--sage-deep)}
+.dl-row dd{margin:0;font-size:15.5px;line-height:1.7}
+.career-inline{display:flex;flex-wrap:wrap;gap:6px 30px}
+.career-inline b{font-weight:500}
+.career-inline .muted{color:var(--sub);font-size:13.5px;margin-left:6px}
+
+/* ---------- project overview ---------- */
+.proj-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:64px;align-items:start;margin-bottom:88px}
+.proj-lead{font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.8vw,24px);line-height:1.6;letter-spacing:-.015em;margin:0 0 20px}
+.proj-body{font-size:15.5px;color:var(--sub);line-height:1.85;margin:0 0 34px}
+.mini-label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.24em;color:var(--sage-deep);margin:0 0 12px}
+.spec-list{list-style:none;margin:0 0 34px;padding:0;border-top:1px solid var(--line)}
+.spec-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec-list .spec-name{font-weight:500}
+.spec-list .spec-val{color:var(--sub);font-size:13.5px;letter-spacing:.01em;white-space:nowrap}
+.proj-did{font-size:14.5px;color:var(--sub);line-height:1.8;margin:0}
+.proj-figure{margin:0}
+.proj-figure .shot{width:100%}
+.proj-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.figcap{display:flex;justify-content:space-between;gap:12px;padding-top:12px;font-size:12.5px;color:var(--sub);letter-spacing:.01em;line-height:1.6}
+
+/* ---------- detail cuts ---------- */
+.cut-group + .cut-group{margin-top:76px}
+.cut-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.cut-head h3{font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.7vw,23px);letter-spacing:-.02em;line-height:1.4;margin:0}
+.cut-head .sub{font-size:13.5px;color:var(--sub);margin:6px 0 0;line-height:1.6}
+.cut-range{font-size:12px;letter-spacing:.14em;color:var(--sage-deep);white-space:nowrap;padding-bottom:4px}
+.cuts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;align-items:stretch}
+.cut-card{display:flex;flex-direction:column;text-align:left;cursor:zoom-in}
+.cut-thumb{position:relative;display:block;aspect-ratio:3/4;background:#fff;border:1px solid var(--line);overflow:hidden;transition:box-shadow .3s ease,transform .3s ease}
+.cut-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.cut-card:hover .cut-thumb,.cut-card:focus-visible .cut-thumb{transform:translateY(-3px);box-shadow:0 20px 36px -20px rgba(30,34,30,.38)}
+.cut-card:hover .cut-thumb img{transform:scale(1.035)}
+.cut-thumb::after,.shot::after{
+  content:"확대";position:absolute;right:10px;bottom:10px;padding:5px 10px;
+  background:rgba(30,34,30,.74);color:#F7F5F1;font-size:11px;letter-spacing:.14em;line-height:1.4;
+  opacity:0;transform:translateY(4px);transition:opacity .25s ease,transform .25s ease;pointer-events:none;
+}
+.cut-card:hover .cut-thumb::after,.cut-card:focus-visible .cut-thumb::after,
+.shot:hover::after,.shot:focus-visible::after{opacity:1;transform:none}
+.cut-meta{display:flex;align-items:baseline;gap:9px;margin-top:12px;line-height:1.5}
+.cut-no{font-family:var(--latin);font-size:13px;color:var(--sage-deep);letter-spacing:.1em}
+.cut-title{font-size:13.5px;color:var(--ink)}
+.cut-summary{display:flex;flex-direction:column;justify-content:center;padding:26px 24px;background:var(--sage-soft);border:1px solid rgba(124,139,111,.32)}
+.cs-label{font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--sage-deep)}
+.cs-num{font-family:var(--latin);font-size:60px;line-height:1.05;color:var(--sage-deep);letter-spacing:.02em;margin-top:22px}
+.cs-unit{font-size:12.5px;color:var(--sub);letter-spacing:.04em;display:block}
+.cs-desc{font-size:13px;color:var(--sub);line-height:1.65;margin:22px 0 0}
+.note-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--sub);letter-spacing:.01em}
+.note-bar .brand-note{font-size:11.5px;letter-spacing:.16em;color:var(--sage-deep)}
+
+/* ---------- shared "shot" (zoomable figure inside a card) ---------- */
+.shot{position:relative;display:block;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.shot img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.03)}
+.shot.flat{border-color:transparent}
+
+/* ---------- campaign / localization / SNS ---------- */
+.block + .block{margin-top:118px}
+.block-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 48px;flex-wrap:wrap;margin-bottom:36px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.block-title{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.4vw,32px);letter-spacing:-.025em;line-height:1.35;margin:12px 0 0}
+.block-lead{font-size:15px;color:var(--sub);line-height:1.7;margin:0;max-width:460px}
+.block-lead strong{color:var(--ink);font-weight:500}
+
+.season-grid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:40px;align-items:start}
+.season-copy{background:var(--sage);color:#F7F5F1;padding:34px 32px;position:sticky;top:100px}
+.season-copy .eyebrow{color:#E4E9DB}
+.season-copy p{font-size:14.5px;line-height:1.85;color:rgba(247,245,241,.9);margin:16px 0 30px}
+.copy-card{border-top:1px solid rgba(247,245,241,.35);padding-top:24px}
+.copy-label{display:block;font-size:11px;font-weight:600;letter-spacing:.24em;color:#E4E9DB;margin-bottom:12px}
+.copy-main{font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.6vw,23px);line-height:1.55;letter-spacing:-.02em;color:#F7F5F1;margin:0 0 12px}
+.copy-sub{font-size:13px !important;color:rgba(247,245,241,.82) !important;margin:0 !important;line-height:1.6 !important}
+.season-gallery{display:grid;grid-template-columns:1fr 1.32fr 0.96fr;gap:22px;align-items:end}
+.media-card{margin:0;min-width:0}
+.media-card .shot{width:100%}
+.media-card .shot img{width:100%}
+.media-card .figcap{display:block}
+
+.loc-board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.loc-note{padding-right:8px}
+.loc-note p{font-size:15px;color:var(--sub);line-height:1.85;margin:0 0 24px}
+.rules{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rules li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.6}
+.rules .tag{font-family:var(--latin);font-size:12px;letter-spacing:.14em;color:var(--sage-deep)}
+.rules .tag.ko{font-family:var(--sans);font-weight:600;letter-spacing:.16em}
+.loc-small{font-size:12.5px;color:var(--sub);margin:18px 0 0 !important}
+.loc-card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.loc-card .shot{border:0;border-bottom:1px solid var(--line)}
+.loc-card .shot::after{right:12px;bottom:12px}
+.loc-amazon .shot img{aspect-ratio:3/4;object-fit:cover}
+.loc-qoo .shot img{aspect-ratio:16/9;object-fit:cover}
+.loc-copy{padding:24px 24px 26px}
+.loc-brand{font-family:var(--latin);font-size:19px;letter-spacing:.05em;color:var(--sage-deep);margin:0 0 12px}
+.loc-headline{font-family:var(--serif);font-weight:500;font-size:17px;line-height:1.55;letter-spacing:-.01em;margin:0 0 12px}
+.loc-meta{font-size:13px;color:var(--sub);line-height:1.7;margin:0}
+.loc-meta + .loc-meta{margin-top:2px}
+.loc-tagline{font-size:14px;color:var(--ink);margin:12px 0 0}
+
+.sns-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.sns-grid .media-card .shot img{aspect-ratio:1/1;object-fit:cover}
+.sns-lead{font-size:15.5px;color:var(--sub);line-height:1.8;margin:-18px 0 34px;max-width:900px}
+
+/* ---------- AI workflow ---------- */
+.flow-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:60px;align-items:start}
+.process-list{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--ink)}
+.process-list li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;align-items:baseline;padding:19px 0;border-bottom:1px solid var(--line)}
+.process-list .step-no{font-family:var(--latin);font-size:13px;color:var(--sage-deep);letter-spacing:.1em}
+.process-list .step-name{font-size:16.5px;font-weight:500;line-height:1.5}
+.process-list .step-sub{display:block;font-size:12.5px;font-weight:400;color:var(--sub);letter-spacing:.01em;margin-top:2px}
+.cases{display:flex;flex-direction:column;gap:18px}
+.case{background:var(--card);border:1px solid var(--line);padding:26px 30px 28px}
+.case-label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.22em;color:var(--sage-deep);margin-bottom:10px}
+.case h4{font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.5;letter-spacing:-.015em;margin:0 0 10px}
+.case p{font-size:14px;color:var(--sub);line-height:1.85;margin:0}
+.flow-foot{display:flex;align-items:flex-start;gap:12px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;line-height:1.7}
+.flow-foot::before{content:"";flex:0 0 8px;width:8px;height:8px;background:var(--sage);margin-top:9px}
+
+/* ---------- earlier work ---------- */
+.career-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:-26px 0 36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.career-item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.career-item .c-name{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:-.01em}
+.career-item .c-role{font-size:13px;color:var(--sage-deep);margin-top:2px}
+.career-item .c-period{font-family:var(--latin);font-size:12.5px;color:var(--sub);letter-spacing:.08em;white-space:nowrap}
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+.work-card{background:var(--card);border:1px solid var(--line);padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.work-card .stack{display:flex;flex-direction:column;gap:12px}
+.work-card .stack .shot.flat{border:1px solid var(--line-soft)}
+.work-card .banner-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.work-card .banner-grid .shot img{aspect-ratio:1/1;object-fit:cover}
+.phone-row{display:flex;justify-content:center;align-items:flex-end;gap:16px;padding:6px 4px 4px}
+.phone-row .shot{border:1px solid var(--line-soft);flex:0 1 auto;width:calc(50% - 8px);max-width:170px}
+.phone-row .shot img{width:100%;aspect-ratio:351/622;object-fit:contain;background:#fff}
+.work-cap{margin-top:2px;padding-top:14px;border-top:1px solid var(--line)}
+.work-cap h3{font-family:var(--serif);font-weight:600;font-size:16.5px;letter-spacing:-.015em;line-height:1.5;margin:0 0 4px}
+.work-cap p{font-size:12.5px;color:var(--sub);line-height:1.6;margin:0}
+
+/* ---------- footer / how we work ---------- */
+.how{padding:132px 0 0;margin-top:132px;border-top:1px solid var(--line);background:linear-gradient(to bottom, rgba(232,236,225,.35), rgba(232,236,225,0) 340px)}
+.how .sec-head{border-bottom-color:var(--ink)}
+.how-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:64px;align-items:stretch}
+.how-copy .p-lead{font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.8vw,24px);line-height:1.65;letter-spacing:-.015em;margin:0 0 20px}
+.how-copy .p-body{font-size:15.5px;color:var(--sub);line-height:1.85;margin:0 0 40px}
+.how-quote{margin:0 0 30px;padding:6px 0 6px 26px;border-left:2px solid var(--sage)}
+.how-quote .q1,.how-quote .q2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,2.8vw,38px);line-height:1.4;letter-spacing:-.025em;margin:0}
+.how-quote .q2{color:var(--sage-deep)}
+.how-quote .q3{font-size:15px;color:var(--sub);margin:14px 0 0}
+.how-small{font-size:13px;color:var(--sub);margin:0;line-height:1.7}
+.how-panel{background:var(--sage);color:#F7F5F1;padding:42px 40px 38px;display:flex;flex-direction:column}
+.panel-label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.26em;color:#E4E9DB}
+.scope-list{list-style:none;margin:26px 0 40px;padding:0}
+.scope-list li{padding:13px 0;border-bottom:1px solid rgba(247,245,241,.3);font-size:16.5px;line-height:1.5}
+.scope-list li:first-child{border-top:1px solid rgba(247,245,241,.3)}
+.panel-brand{margin-top:auto;font-family:var(--latin);font-size:44px;letter-spacing:.16em;line-height:1;color:#F7F5F1}
+.contact-box{margin-top:76px;padding:36px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap}
+.contact-lead{font-size:14px;color:var(--sub);margin:8px 0 0}
+.contact-mail{font-family:var(--latin);font-size:clamp(22px,2.8vw,36px);letter-spacing:.02em;line-height:1.3;padding-bottom:4px;border-bottom:1px solid var(--sage);transition:color .2s ease,border-color .2s ease}
+.contact-mail:hover{color:var(--sage-deep);border-color:var(--sage-deep)}
+.site-foot{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:24px 0 38px;font-size:11.5px;color:var(--sub);letter-spacing:.1em}
+.site-foot .latin{font-family:var(--latin);letter-spacing:.14em}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(17,19,17,.95);display:flex;align-items:center;justify-content:center;padding:60px 84px 70px;animation:lb-in .22s ease both}
+.lightbox[hidden]{display:none}
+@keyframes lb-in{from{opacity:0}to{opacity:1}}
+.lb-figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;max-width:100%;max-height:100%;min-height:0}
+.lb-img{max-width:min(100%, 1000px);max-height:calc(100vh - 170px);width:auto;height:auto;object-fit:contain;background:#101210;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.lb-cap{display:flex;align-items:baseline;justify-content:center;gap:18px;flex-wrap:wrap;color:#F7F5F1;font-size:14px;letter-spacing:.02em;line-height:1.5;text-align:center}
+.lb-count{font-family:var(--latin);font-size:13px;letter-spacing:.14em;color:#B9C4AC}
+.lb-btn{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid rgba(247,245,241,.3);color:#F7F5F1;display:flex;align-items:center;justify-content:center;transition:background .2s ease,border-color .2s ease}
+.lb-btn:hover{background:rgba(247,245,241,.14);border-color:rgba(247,245,241,.6)}
+.lb-btn svg{width:18px;height:18px}
+.lb-close{top:18px;right:22px}
+.lb-prev{left:22px;top:50%;transform:translateY(-50%)}
+.lb-next{right:22px;top:50%;transform:translateY(-50%)}
+.lb-btn[hidden]{display:none}
+.lb-btn[disabled]{opacity:.25;pointer-events:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .wrap{width:calc(100% - 72px)}
+  .cuts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .season-grid{grid-template-columns:1fr}
+  .season-copy{position:static}
+  .loc-board{grid-template-columns:1fr 1fr}
+  .loc-note{grid-column:1 / -1;padding-right:0}
+  .loc-note .rules{max-width:560px}
+}
+@media (max-width:980px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .nav.open{
+    display:flex;position:fixed;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:10px 36px 26px;
+    box-shadow:0 24px 40px -24px rgba(30,34,30,.25);
+  }
+  .nav.open a{font-size:15px;padding:13px 0;border-bottom:1px solid var(--line-soft)}
+  .nav.open a::after{display:none}
+  .nav.open .nav-cta{margin-top:14px;padding:12px 18px;text-align:center;border-bottom:1px solid var(--line)}
+  .hero{padding-top:118px}
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero-figure{justify-self:start;max-width:420px}
+  .hero-figure::before{inset:14px -14px -14px 14px}
+  .profile-grid{grid-template-columns:1fr;gap:36px}
+  .proj-grid{grid-template-columns:1fr;gap:40px}
+  .flow-grid{grid-template-columns:1fr;gap:44px}
+  .how-grid{grid-template-columns:1fr;gap:40px}
+  .work-grid{grid-template-columns:1fr;gap:22px}
+  .work-card{max-width:640px}
+  .cuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .career-bar{grid-template-columns:1fr;gap:16px}
+}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 40px)}
+  .brand-sub{display:none}
+  .hero{padding-top:112px}
+  .hero-stats{grid-template-columns:1fr;margin-top:52px}
+  .stat{padding:20px 0}
+  .stat + .stat{border-left:0;border-top:1px solid var(--line)}
+  .stat-num{font-size:36px;display:inline-block;margin-right:14px}
+  .stat-label{display:inline-block;margin-top:0}
+  .stat-desc{display:block}
+  .section{padding-top:92px}
+  .how{padding-top:92px;margin-top:92px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:38px}
+  .sec-side{padding-bottom:0}
+  .dl-row{grid-template-columns:1fr;gap:6px;padding:18px 0}
+  .cuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .cut-summary{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:10px 14px;padding:20px}
+  .cut-summary .cs-label{flex-basis:100%}
+  .cut-summary .cs-num{margin-top:0;font-size:44px}
+  .cut-summary .cs-desc{flex-basis:100%;margin-top:4px}
+  .season-gallery{grid-template-columns:1fr 1fr;gap:16px}
+  .season-gallery .media-card:first-child{grid-row:span 2}
+  .loc-board{grid-template-columns:1fr}
+  .sns-grid{grid-template-columns:1fr;gap:22px}
+  .sns-grid .media-card{max-width:520px}
+  .block + .block{margin-top:84px}
+  .how-panel{padding:32px 26px 30px}
+  .panel-brand{font-size:36px}
+  .contact-box{padding:28px 0}
+  .lightbox{padding:64px 12px 92px}
+  .lb-prev,.lb-next{top:auto;bottom:18px;transform:none}
+  .lb-prev{left:20px}
+  .lb-next{right:20px}
+  .lb-img{max-height:calc(100vh - 210px)}
+}
+@media (max-width:460px){
+  .cuts{grid-template-columns:1fr 1fr;gap:12px}
+  .cut-meta{gap:6px}
+  .cut-title{font-size:12.5px}
+  .season-gallery{grid-template-columns:1fr}
+  .season-gallery .media-card:first-child{grid-row:auto}
+  .hero-person{flex-direction:column;align-items:flex-start;gap:8px}
+  .hero-person .role{padding-left:0;border-left:0}
+  .site-foot{flex-direction:column;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <span class="brand-logo">VERMUE</span>
+      <span class="brand-sub">박정은 포트폴리오</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 섹션">
+      <a href="#profile">프로필</a>
+      <a href="#project">상세페이지 14컷</a>
+      <a href="#campaign">캠페인 · 현지화 · SNS</a>
+      <a href="#workflow">AI 워크플로</a>
+      <a href="#earlier">기존 작업</a>
+      <a class="nav-cta" href="#contact">연락하기</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-controls="nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= 1. HERO ================= -->
+<section class="hero" aria-label="표지">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">PORTFOLIO · 2026</p>
+        <h1 class="hero-title">VERMUE</h1>
+        <p class="hero-sub">Azelaic Clear Ampoule</p>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-lead">가상 뷰티 브랜드 상세페이지 ·<br>시즌 캠페인 · SNS 디자인</p>
+        <p class="hero-desc">생성형 AI 이미지 + 포토샵 리터칭 + 일러스트레이터 편집·레이아웃</p>
+        <div class="hero-person">
+          <span class="name">박정은</span>
+          <span class="role">시각·웹 디자이너<br>Portfolio 2026</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <button type="button" class="hero-zoom" data-gallery="hero" data-caption="VERMUE Azelaic Clear Ampoule — 마스터 병 컷" aria-label="VERMUE 아젤라익 클리어 앰플 이미지 크게 보기">
+          <img src="assets/hero_ampoule.webp" width="864" height="1152" alt="VERMUE 아젤라익 클리어 앰플 마스터 병 — 세이지 그라데이션 배경" fetchpriority="high">
+        </button>
+        <figcaption><span>VERMUE Azelaic Clear Ampoule</span><span>30ml · PAD 10%</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="hero-stats" role="list" aria-label="프로젝트 요약">
+      <div class="stat" role="listitem">
+        <span class="stat-num">14</span>
+        <span class="stat-label">상세페이지 컷</span>
+        <span class="stat-desc">750×1000px · 컷 단위 내보내기</span>
+      </div>
+      <div class="stat" role="listitem">
+        <span class="stat-num">3</span>
+        <span class="stat-label">라인업 제품</span>
+        <span class="stat-desc">토너 · 앰플 · 젤 크림</span>
+      </div>
+      <div class="stat" role="listitem">
+        <span class="stat-num">4</span>
+        <span class="stat-label">확장 채널</span>
+        <span class="stat-desc">자사몰 · Amazon US · Qoo10 JP · SNS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. PROFILE & TOOLS ================= -->
+<section class="section" id="profile">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">PROFILE</span><span class="sec-no">01</span></div>
+        <h2 class="sec-title">시각·웹 디자이너 <em>박정은</em></h2>
+      </div>
+      <span class="sec-side">Visual &amp; Web Designer</span>
+    </div>
+
+    <div class="profile-grid">
+      <div class="profile-id">
+        <h3 class="profile-name">박정은</h3>
+        <p class="profile-en">Visual &amp; Web Designer</p>
+        <div class="profile-rule" aria-hidden="true"></div>
+        <p class="profile-affil"><strong>KTH 올레tv(olleh tv)</strong><br>시각디자인·GUI / olleh tv 편성 운영·UI<br><br><strong>퓨처로봇(Future Robot)</strong><br>그래픽디자이너 / 안내로봇·키오스크 UI</p>
+      </div>
+
+      <div class="profile-copy">
+        <p class="p-lead">시각·웹 디자이너 박정은입니다. KTH 올레tv(olleh tv), 퓨처로봇(Future Robot) 안내로봇·키오스크 UI를 작업했습니다.</p>
+        <p class="p-body">지금은 생성형 AI 디자인 과정을 수강하며, AI로 만든 이미지를 그대로 쓰지 않고 <strong>리터칭과 레이아웃</strong>으로 실제 상세페이지 규격에 맞게 완성하는 방식을 연습하고 있습니다.</p>
+      </div>
+    </div>
+
+    <dl class="dl">
+      <div class="dl-row">
+        <dt>사용 도구</dt>
+        <dd>Photoshop / Illustrator / Nano Banana(생성형 AI)</dd>
+      </div>
+      <div class="dl-row">
+        <dt>작업 범위</dt>
+        <dd>상세페이지 컷 디자인 · 배너 · SNS 에셋 · 해외 현지화 카피 적용</dd>
+      </div>
+      <div class="dl-row">
+        <dt>수강 과정</dt>
+        <dd>패스트캠퍼스 「나노바나나로 끝내는 뷰티 AI 비주얼」 수강 중</dd>
+      </div>
+      <div class="dl-row">
+        <dt>경력</dt>
+        <dd>
+          <span class="career-inline">
+            <span><b>KTH 올레tv</b><span class="muted">2011.02 — 2015.01 · 시각디자인·GUI / olleh tv 편성 운영·UI</span></span>
+            <span><b>퓨처로봇</b><span class="muted">2015.07 — 2018.12 · 그래픽디자이너 / 안내로봇·키오스크 UI</span></span>
+          </span>
+        </dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= 3. PROJECT — DETAIL PAGE 14 CUTS ================= -->
+<section class="section" id="project">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">PROJECT — VERMUE AZELAIC CLEAR LINE</span><span class="sec-no">02</span></div>
+        <h2 class="sec-title">프로젝트 — VERMUE <em>아젤라익 클리어 라인</em></h2>
+      </div>
+      <span class="sec-side">DETAIL PAGE · 14 CUTS</span>
+    </div>
+
+    <div class="proj-grid">
+      <div class="proj-copy">
+        <p class="proj-lead">오후가 되면 T존부터 번들거리는 복합성 피부를 위한 가상 브랜드를 기획하고, 상세페이지 14컷으로 완성했습니다.</p>
+        <p class="proj-body">핵심 성분은 아젤라익 유도체(PAD) 10%, 병풀추출물 75% 베이스에 담았습니다. (예시 수치)<br>순수 아젤라익애씨드 대신 수용성 유도체를 선택해 에탄올 없이 가볍게 흡수되는 워터리 제형으로 설계했습니다.</p>
+
+        <span class="mini-label">구성</span>
+        <ul class="spec-list">
+          <li><span class="spec-name">아젤라익 밸런싱 토너</span><span class="spec-val">150ml</span></li>
+          <li><span class="spec-name">아젤라익 클리어 앰플</span><span class="spec-val">30ml · 32,000원</span></li>
+          <li><span class="spec-name">아젤라익 수딩 젤 크림</span><span class="spec-val">50ml</span></li>
+        </ul>
+
+        <span class="mini-label">이 프로젝트에서 한 일</span>
+        <p class="proj-did">브랜드·제품 기획 / 카피 작성 / AI 이미지 생성과 선별 / 포토샵 리터칭 / 일러스트레이터 편집·레이아웃 / 750×1000px 컷 단위 내보내기</p>
+      </div>
+
+      <figure class="proj-figure">
+        <button type="button" class="shot" data-gallery="lineup" data-caption="VERMUE 3종 라인업 — 토너 · 앰플 · 젤 크림" aria-label="VERMUE 3종 라인업 이미지 크게 보기">
+          <img src="assets/lineup_3.webp" width="1344" height="756" alt="VERMUE 아젤라익 클리어 라인 3종 라인업 — 토너 · 앰플 · 젤 크림" loading="lazy">
+        </button>
+        <figcaption class="figcap"><span>VERMUE 3종 라인업 — 토너 · 앰플 · 젤 크림</span></figcaption>
+      </figure>
+    </div>
+
+    <!-- group 1: cuts 01-05 -->
+    <div class="cut-group">
+      <div class="cut-head">
+        <div>
+          <h3>상세페이지 14컷 — 후킹부터 근거까지</h3>
+          <p class="sub">첫 화면 후킹부터 성분 근거까지, 흐름에 맞춰 순서를 잡았습니다.</p>
+        </div>
+        <span class="cut-range">컷 01 — 05</span>
+      </div>
+      <div class="cuts">
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 01 · 후킹">
+          <span class="cut-thumb"><img src="assets/cuts/cut_01.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 01 — 후킹: 오후의 번들거림까지 가볍게 정돈하는 한 방울" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">01</span><span class="cut-title">후킹</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 02 · 문제 제기">
+          <span class="cut-thumb"><img src="assets/cuts/cut_02.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 02 — 문제 제기: 아침엔 괜찮아 보이는데 오후가 되면 T존부터 번들거립니다" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">02</span><span class="cut-title">문제 제기</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 03 · 제품 정의">
+          <span class="cut-thumb"><img src="assets/cuts/cut_03.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 03 — 제품 정의: 흔들린 균형, 딱 한 번 정돈하는 것" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">03</span><span class="cut-title">제품 정의</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 04 · 핵심 성분">
+          <span class="cut-thumb"><img src="assets/cuts/cut_04.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 04 — 핵심 성분: 아젤라익 유도체 PAD 10%" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">04</span><span class="cut-title">핵심 성분</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 05 · 근거 (가상 데이터 예시)">
+          <span class="cut-thumb"><img src="assets/cuts/cut_05.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 05 — 근거: 겉돌지 않고 가볍게 스며드는 균형, 가상 데이터 예시" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">05</span><span class="cut-title">근거 (가상 데이터 예시)</span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- group 2: cuts 06-10 -->
+    <div class="cut-group">
+      <div class="cut-head">
+        <div>
+          <h3>상세페이지 14컷 — 텍스처부터 패키지까지</h3>
+          <p class="sub">텍스처와 사용법, 전성분과 패키지까지 구매 전 확인하는 정보를 담았습니다.</p>
+        </div>
+        <span class="cut-range">컷 06 — 10</span>
+      </div>
+      <div class="cuts">
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 06 · 텍스처">
+          <span class="cut-thumb"><img src="assets/cuts/cut_06.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 06 — 텍스처: 물처럼 흐르고, 남지 않습니다" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">06</span><span class="cut-title">텍스처</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 07 · 사용 장면">
+          <span class="cut-thumb"><img src="assets/cuts/cut_07.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 07 — 사용 장면: 토너 다음, 한 번" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">07</span><span class="cut-title">사용 장면</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 08 · 사용법">
+          <span class="cut-thumb"><img src="assets/cuts/cut_08.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 08 — 사용법: 3초 균형을 잡는 루틴" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">08</span><span class="cut-title">사용법</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 09 · 전성분">
+          <span class="cut-thumb"><img src="assets/cuts/cut_09.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 09 — 전성분: 넣지 않은 것부터 적었습니다" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">09</span><span class="cut-title">전성분</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 10 · 패키지">
+          <span class="cut-thumb"><img src="assets/cuts/cut_10.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 10 — 패키지: 다 쓰면, 종이로 돌아갑니다" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">10</span><span class="cut-title">패키지</span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- group 3: cuts 11-14 + summary cell -->
+    <div class="cut-group">
+      <div class="cut-head">
+        <div>
+          <h3>상세페이지 14컷 — 후기부터 구매 정보까지</h3>
+          <p class="sub">후기·라인업·구매 안내까지 자연스럽게 마무리했습니다.</p>
+        </div>
+        <span class="cut-range">컷 11 — 14</span>
+      </div>
+      <div class="cuts">
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 11 · 후기 (시안용 예시)">
+          <span class="cut-thumb"><img src="assets/cuts/cut_11.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 11 — 후기: 먼저 써본 사람들의 이야기, 시안용 예시" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">11</span><span class="cut-title">후기 (시안용 예시)</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 12 · 라인업">
+          <span class="cut-thumb"><img src="assets/cuts/cut_12.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 12 — 라인업: 같은 결로, 세 가지만" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">12</span><span class="cut-title">라인업</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 13 · 브랜드 문장">
+          <span class="cut-thumb"><img src="assets/cuts/cut_13.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 13 — 브랜드 문장: 화려함보다 편안함을 오래 쓰는 쪽으로" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">13</span><span class="cut-title">브랜드 문장</span></span>
+        </button>
+        <button type="button" class="cut-card" data-gallery="cuts" data-caption="컷 14 · 구매 정보">
+          <span class="cut-thumb"><img src="assets/cuts/cut_14.webp" width="750" height="1000" alt="VERMUE 상세페이지 컷 14 — 구매 정보: 첫 구매 10% · 무료배송, 오늘 주문 내일 도착, 32,000원" loading="lazy"></span>
+          <span class="cut-meta"><span class="cut-no">14</span><span class="cut-title">구매 정보</span></span>
+        </button>
+        <div class="cut-summary" aria-label="상세페이지 14컷 전체 구성">
+          <span class="cs-label">SECTION</span>
+          <span class="cs-num">14</span>
+          <span class="cs-unit">cuts · 750×1000px</span>
+          <p class="cs-desc">상세페이지 14컷 전체 구성</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="note-bar">
+      <span>AI 생성 + 리터칭 / 가상 수치·후기는 예시로 표기 · 이미지를 클릭하면 크게 볼 수 있습니다.</span>
+      <span class="brand-note">VERMUE — AZELAIC CLEAR LINE</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. CAMPAIGN · LOCALIZATION · SNS ================= -->
+<section class="section" id="campaign">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">CAMPAIGN · LOCALIZATION · SNS</span><span class="sec-no">03</span></div>
+        <h2 class="sec-title">시즌 캠페인 · 해외 현지화 · <em>SNS 에셋</em></h2>
+        <p class="sec-lead">같은 제품과 톤을 시즌, 해외 규격, SNS 비율에 맞춰 어떻게 확장하는지 보여줍니다.</p>
+      </div>
+      <span class="sec-side">MULTI-CHANNEL</span>
+    </div>
+
+    <!-- 4-1. season campaign -->
+    <div class="block" id="season">
+      <div class="block-head">
+        <div>
+          <span class="eyebrow">SEASON CAMPAIGN</span>
+          <h3 class="block-title">시즌 캠페인 — VERMUE HOLIDAY</h3>
+        </div>
+        <p class="block-lead"><strong>같은 제품 이미지를 시즌 무드로 확장했습니다.</strong></p>
+      </div>
+
+      <div class="season-grid">
+        <aside class="season-copy">
+          <span class="eyebrow">CAMPAIGN NOTE</span>
+          <p>눈 위 3종 라인업과 세이지 리본 선물상자로 브랜드 톤(#F7F5F1 · #7C8B6F)은 유지하면서 겨울 시즌 메인컷과 SNS 배너로 재사용할 수 있게 만들었습니다.</p>
+          <div class="copy-card">
+            <span class="copy-label">적용 카피</span>
+            <p class="copy-main">겨울의 피부에,<br>조용한 쉼을 선물하세요</p>
+            <p class="copy-sub">아젤라익 클리어 라인 토너 · 앰플 · 젤 크림</p>
+          </div>
+        </aside>
+
+        <div class="season-gallery">
+          <figure class="media-card">
+            <button type="button" class="shot" data-gallery="campaign" data-caption="시즌 메인컷 — 눈 위 3종 라인업" aria-label="홀리데이 시즌 메인컷 크게 보기">
+              <img src="assets/holiday_main.webp" width="750" height="1000" alt="홀리데이 시즌 메인컷 — 눈 위에 놓인 VERMUE 3종 라인업과 '겨울의 피부에, 조용한 쉼을 선물하세요' 카피" loading="lazy">
+            </button>
+            <figcaption class="figcap"><span>시즌 메인컷 — 눈 위 3종 라인업</span></figcaption>
+          </figure>
+          <figure class="media-card">
+            <button type="button" class="shot" data-gallery="campaign" data-caption="PC 가로형 프로모션 배너" aria-label="가로형 홀리데이 프로모션 배너 크게 보기">
+              <img src="assets/campaign_pc.webp" width="1152" height="864" alt="PC 가로형 프로모션 배너 — 마음을 전하는 베르뮤 홀리데이 세트, 토너·앰플·젤 크림 3종" loading="lazy">
+            </button>
+            <figcaption class="figcap"><span>PC 가로형 프로모션 배너</span></figcaption>
+          </figure>
+          <figure class="media-card">
+            <button type="button" class="shot" data-gallery="campaign" data-caption="모바일 세로형 배너" aria-label="세로형 홀리데이 배너 크게 보기">
+              <img src="assets/campaign_mobile.webp" width="895" height="1120" alt="모바일 세로형 배너 — 마음을 전하는 베르뮤 홀리데이 세트, 12월 한정" loading="lazy">
+            </button>
+            <figcaption class="figcap"><span>모바일 세로형 배너</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4-2. global localization -->
+    <div class="block" id="localization">
+      <div class="block-head">
+        <div>
+          <span class="eyebrow">GLOBAL LOCALIZATION</span>
+          <h3 class="block-title">해외 현지화 — Amazon US / Qoo10 JP</h3>
+        </div>
+        <p class="block-lead"><strong>같은 컷을 재사용하고 카피만 현지 규정에 맞게 바꿨습니다.</strong></p>
+      </div>
+
+      <div class="loc-board">
+        <div class="loc-note">
+          <p>근거 없는 배지(Sensitive Skin Tested · Vegan · pH 5.5)는 넣지 않았고, 일본 카피에서는 약용·여드름 치료·미백 표현을 제외했습니다.</p>
+          <span class="mini-label">지킨 것</span>
+          <ul class="rules">
+            <li><span class="tag">US</span><span>영어 카피 · oz 단위 병기</span></li>
+            <li><span class="tag">JP</span><span>일본어 카피 · 약효 표현 제외</span></li>
+            <li><span class="tag ko">공통</span><span>근거 없는 인증 배지 사용 안 함</span></li>
+          </ul>
+          <p class="loc-small">각 카피는 시안으로 배치했습니다.</p>
+        </div>
+
+        <article class="loc-card loc-amazon">
+          <button type="button" class="shot" data-gallery="loc" data-caption="Amazon US — A+ 서브컷" aria-label="Amazon US A+ 서브컷 이미지 크게 보기">
+            <img src="assets/amazon_sub.webp" width="864" height="1152" alt="Amazon US A+ 서브컷 — VERMUE 3종 제품 이미지" loading="lazy">
+          </button>
+          <div class="loc-copy">
+            <p class="loc-brand">Amazon US</p>
+            <p class="loc-headline">Balance the shine. Keep it light.</p>
+            <p class="loc-meta">Azelaic Clear Ampoule · PAD 10% · 30ml / 1.01 fl. oz.</p>
+            <p class="loc-tagline">Water-light. Never sticky.</p>
+          </div>
+        </article>
+
+        <article class="loc-card loc-qoo">
+          <button type="button" class="shot" data-gallery="loc" data-caption="Qoo10 JP — 커버 이미지" aria-label="Qoo10 JP 커버 이미지 크게 보기">
+            <img src="assets/qoo10_cover.webp" width="1008" height="567" alt="Qoo10 JP 커버 이미지 — VERMUE 아젤라익 클리어 라인 3종 제품" loading="lazy">
+          </button>
+          <div class="loc-copy">
+            <p class="loc-brand">Qoo10 JP</p>
+            <p class="loc-headline">午後のテカリまで、軽やかに整える一滴</p>
+            <p class="loc-meta">アゼライン酸誘導体 PAD 10%</p>
+            <p class="loc-meta">クリアアンプル 30ml</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-bar">
+        <span>현지 규정에 맞춰 카피만 교체 · 근거 없는 인증 배지 없음</span>
+        <span class="brand-note">VERMUE — AZELAIC CLEAR LINE</span>
+      </div>
+    </div>
+
+    <!-- 4-3. SNS assets -->
+    <div class="block" id="sns">
+      <div class="block-head">
+        <div>
+          <span class="eyebrow">SNS ASSETS</span>
+          <h3 class="block-title">SNS 에셋</h3>
+        </div>
+        <span class="sec-side">1080 × 1080</span>
+      </div>
+      <p class="sns-lead">상세페이지와 홀리데이 무드를 1:1 비율로 다시 잡아 피드와 배너에 바로 쓸 수 있는 형태로 만들었습니다. 영문 카피는 Amazon US와 같은 문장을 씁니다.</p>
+
+      <div class="sns-grid">
+        <figure class="media-card">
+          <button type="button" class="shot" data-gallery="sns" data-caption="영문 정사각형 배너 · 1080×1080" aria-label="영문 정사각형 SNS 배너 크게 보기">
+            <img src="assets/sns_en.webp" width="1080" height="1080" alt="영문 정사각형 SNS 배너 — Balance the shine. Keep it light. VERMUE 3종" loading="lazy">
+          </button>
+          <figcaption class="figcap"><span>영문 정사각형 배너 · 1080×1080</span></figcaption>
+        </figure>
+        <figure class="media-card">
+          <button type="button" class="shot" data-gallery="sns" data-caption="세이지 니트 기프트 · 1:1" aria-label="세이지 니트 기프트 SNS 컷 크게 보기">
+            <img src="assets/sns_knit.webp" width="1080" height="1080" alt="세이지 니트 기프트 컷 — 크라프트 선물 상자에 담긴 VERMUE 3종과 세이지 니트 소품" loading="lazy">
+          </button>
+          <figcaption class="figcap"><span>세이지 니트 기프트 · 1:1</span></figcaption>
+        </figure>
+        <figure class="media-card">
+          <button type="button" class="shot" data-gallery="sns" data-caption="워터리 제형 · 병풀 베이스 · 1:1" aria-label="워터리 제형 병풀 베이스 SNS 컷 크게 보기">
+            <img src="assets/sns_water.webp" width="1024" height="1024" alt="워터리 제형 · 병풀 베이스 컷 — 투명한 세럼 위에 놓인 병풀 잎과 물방울" loading="lazy">
+          </button>
+          <figcaption class="figcap"><span>워터리 제형 · 병풀 베이스 · 1:1</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="note-bar">
+        <span>같은 톤을 1:1 · 스토리 · PC 가로형까지 확장</span>
+        <span class="brand-note">VERMUE — AZELAIC CLEAR LINE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. AI WORKFLOW ================= -->
+<section class="section" id="workflow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">AI WORKFLOW</span><span class="sec-no">04</span></div>
+        <h2 class="sec-title">AI 워크플로 — <em>생성보다 판단이 중요했습니다</em></h2>
+      </div>
+      <span class="sec-side">PROCESS &amp; JUDGMENT</span>
+    </div>
+
+    <div class="flow-grid">
+      <div>
+        <span class="eyebrow">PROCESS</span>
+        <ol class="process-list">
+          <li><span class="step-no">01</span><span class="step-name">레퍼런스 분석</span></li>
+          <li><span class="step-no">02</span><span class="step-name">마스터 병 고정</span></li>
+          <li><span class="step-no">03</span><span class="step-name">프롬프트 생성<span class="step-sub">Nano Banana</span></span></li>
+          <li><span class="step-no">04</span><span class="step-name">포토샵 리터칭<span class="step-sub">라벨 · 색 · 반짝이 제거</span></span></li>
+          <li><span class="step-no">05</span><span class="step-name">일러스트레이터 레이아웃<span class="step-sub">카피 · 아이콘 · 표</span></span></li>
+          <li><span class="step-no">06</span><span class="step-name">컷 단위 내보내기<span class="step-sub">750×1000px</span></span></li>
+        </ol>
+      </div>
+
+      <div class="cases">
+        <article class="case">
+          <span class="case-label">판단 사례 1</span>
+          <h4>사용 장면의 논리 오류 수정</h4>
+          <p>손에 든 병이 닫혀 있는데 위 손에도 스포이드가 있어 두 개로 보였습니다. 병만 열린 상태로 바꾸는 수정 프롬프트로 해결하고, 라벨과 얼굴, 볼 위 방울은 그대로 유지했습니다.</p>
+        </article>
+        <article class="case">
+          <span class="case-label">판단 사례 2</span>
+          <h4>성분 방향 전환을 텍스트만으로 처리</h4>
+          <p>병풀 진정에서 아젤라익 유도체로 방향을 바꿀 때 이미지를 다시 만들지 않고 라벨 문구와 텍스트 레이어만 교체했습니다.</p>
+        </article>
+        <article class="case">
+          <span class="case-label">판단 사례 3</span>
+          <h4>가격 오해를 막기 위한 단품 이미지 교체</h4>
+          <p>마지막 구매 컷(컷 14)에 3종 세트 이미지를 넣으면 32,000원이 세트 가격으로 오해될 수 있어, 단품 앰플만 담긴 크라프트 택배 박스 컷으로 교체했습니다.</p>
+        </article>
+      </div>
+    </div>
+
+    <p class="flow-foot">로고는 AI 목업의 근사 글자가 아니라 실제 Marcellus 폰트로 설정했습니다.</p>
+  </div>
+</section>
+
+<!-- ================= 6. EARLIER WORK ================= -->
+<section class="section" id="earlier">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">EARLIER WORK · 2011 — 2018</span><span class="sec-no">05</span></div>
+        <h2 class="sec-title">기존 작업 — KTH 올레tv · <em>퓨처로봇</em></h2>
+        <p class="sec-lead">TV 편성 화면과 이벤트 배너, 쇼핑몰 안내로봇 UI를 만들었습니다. 화면이 놓이는 크기와 정보 순서를 먼저 정하고 그리는 방식은, 지금 베르뮤 상세페이지 작업도 같습니다.</p>
+      </div>
+      <span class="sec-side">KTH · FUTURE ROBOT</span>
+    </div>
+
+    <div class="career-bar">
+      <div class="career-item">
+        <div>
+          <div class="c-name">KTH</div>
+          <div class="c-role">시각디자인·GUI / olleh tv 편성 운영·UI</div>
+        </div>
+        <span class="c-period">2011.02 — 2015.01</span>
+      </div>
+      <div class="career-item">
+        <div>
+          <div class="c-name">퓨처로봇</div>
+          <div class="c-role">그래픽디자이너 / 안내로봇·키오스크 UI</div>
+        </div>
+        <span class="c-period">2015.07 — 2018.12</span>
+      </div>
+    </div>
+
+    <div class="work-grid">
+      <!-- card 1: KTH TV -->
+      <article class="work-card">
+        <div class="stack">
+          <button type="button" class="shot flat" data-gallery="old" data-caption="KTH 올레tv — 편성 화면(TV 화면)" aria-label="KTH 올레tv 편성 화면 크게 보기">
+            <img src="assets/old/tv.webp" width="1216" height="684" alt="KTH 올레tv 편성 화면 — 카테고리 그리드 UI와 TV 홈 화면" loading="lazy">
+          </button>
+          <button type="button" class="shot flat" data-gallery="old" data-caption="KTH 올레tv — TV 이벤트 응모 화면" aria-label="KTH 올레tv 이벤트 배너 크게 보기">
+            <img src="assets/old/event.webp" width="1446" height="444" alt="KTH 올레tv TV 이벤트 응모 화면 — olleh tv 최신영화 랭킹 이벤트 배너" loading="lazy">
+          </button>
+        </div>
+        <div class="work-cap">
+          <h3>KTH 올레tv — 편성 화면과 이벤트 배너</h3>
+          <p>카테고리 그리드 UI · TV 이벤트 응모 화면</p>
+        </div>
+      </article>
+
+      <!-- card 2: olleh tv mobile -->
+      <article class="work-card">
+        <div class="banner-grid">
+          <button type="button" class="shot" data-gallery="old" data-caption="olleh tv mobile — FIFA U-20 청소년월드컵 생중계 배너" aria-label="FIFA U-20 프로모션 배너 크게 보기">
+            <img src="assets/old/fifa.webp" width="400" height="398" alt="olleh tv mobile 프로모션 배너 — FIFA U-20 청소년월드컵 생중계" loading="lazy">
+          </button>
+          <button type="button" class="shot" data-gallery="old" data-caption="olleh tv mobile — 프리미어리그(EPL) 모바일 TV 독점 중계 배너" aria-label="EPL 프로모션 배너 크게 보기">
+            <img src="assets/old/epl.webp" width="399" height="399" alt="olleh tv mobile 프로모션 배너 — 놓쳐서는 안될 EPL 더비 매치" loading="lazy">
+          </button>
+          <button type="button" class="shot" data-gallery="old" data-caption="olleh tv mobile — 퍼시픽 림 독점 공개 배너" aria-label="퍼시픽 림 프로모션 배너 크게 보기">
+            <img src="assets/old/pacific.webp" width="401" height="408" alt="olleh tv mobile 프로모션 배너 — 퍼시픽 림 독점 공개" loading="lazy">
+          </button>
+          <button type="button" class="shot" data-gallery="old" data-caption="olleh tv mobile — 론 레인저 론칭 기념 배너" aria-label="론 레인저 프로모션 배너 크게 보기">
+            <img src="assets/old/roon.webp" width="393" height="361" alt="olleh tv mobile 프로모션 배너 — 론 레인저 론칭 기념" loading="lazy">
+          </button>
+        </div>
+        <div class="work-cap">
+          <h3>KTH 올레tv mobile — 프로모션 배너</h3>
+          <p>스포츠 · 영화 프로모션 배너 세트</p>
+        </div>
+      </article>
+
+      <!-- card 3: Future Robot -->
+      <article class="work-card">
+        <div class="phone-row">
+          <button type="button" class="shot" data-gallery="old" data-caption="퓨처로봇 — 코엑스몰 안내로봇 홈 화면" aria-label="퓨처로봇 안내로봇 홈 화면 크게 보기">
+            <img src="assets/old/home.webp" width="351" height="622" alt="퓨처로봇 코엑스몰 안내로봇 UI — 홈 화면" loading="lazy">
+          </button>
+          <button type="button" class="shot" data-gallery="old" data-caption="퓨처로봇 — 로봇 안내·감정표현 화면" aria-label="퓨처로봇 로봇 안내 화면 크게 보기">
+            <img src="assets/old/furo.webp" width="348" height="622" alt="퓨처로봇 코엑스몰 안내로봇 UI — 로봇 안내·감정표현 화면" loading="lazy">
+          </button>
+        </div>
+        <div class="work-cap">
+          <h3>퓨처로봇 — 코엑스몰 안내로봇 UI</h3>
+          <p>홈 화면 · 로봇 안내·감정표현 화면 (1080×1920)</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="note-bar">
+      <span>기존 포트폴리오에서 화면 위주로 추출 · 원본 작업 화면 그대로</span>
+      <span class="brand-note">박정은 — PORTFOLIO 2026</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= 7. HOW WE WORK / CONTACT ================= -->
+<footer class="how" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">HOW WE WORK</span><span class="sec-no">06</span></div>
+        <h2 class="sec-title">함께 일하는 <em>방식</em></h2>
+      </div>
+      <span class="sec-side">CONTACT</span>
+    </div>
+
+    <div class="how-grid">
+      <div class="how-copy">
+        <p class="p-lead">이미지 제작이 제 작업의 중심입니다. 상세페이지는 컷 단위(750×1000px)로 내보내 업로드 규격에 바로 맞출 수 있게 정리합니다.</p>
+        <p class="p-body">가상 수치와 후기는 예시로 표기하고, 근거 없는 효능·인증 표현은 넣지 않습니다. AI로 만든 이미지도 라벨, 색, 논리 오류를 확인한 뒤에만 씁니다.</p>
+        <blockquote class="how-quote">
+          <p class="q1">화려함보다 편안함을</p>
+          <p class="q2">오래 쓰는 쪽으로.</p>
+          <p class="q3">VERMUE는 그 방향으로 만든 브랜드입니다.</p>
+        </blockquote>
+        <p class="how-small">컷 단위 원본(750×1000px PNG)과 작업 파일을 함께 정리합니다.</p>
+      </div>
+
+      <aside class="how-panel" aria-label="업무 범위">
+        <span class="panel-label">업무 범위</span>
+        <ul class="scope-list">
+          <li>브랜드·제품 기획과 카피</li>
+          <li>AI 이미지 생성과 선별</li>
+          <li>포토샵 리터칭</li>
+          <li>일러스트레이터 편집·레이아웃</li>
+          <li>750×1000px 컷 단위 내보내기</li>
+        </ul>
+        <div class="panel-brand">VERMUE</div>
+      </aside>
+    </div>
+
+    <div class="contact-box">
+      <div>
+        <span class="eyebrow">CONTACT</span>
+        <p class="contact-lead">포트폴리오나 협업 관련 문의는 이메일로 연락 주세요.</p>
+      </div>
+      <a class="contact-mail" href="mailto:applesalang@naver.com">applesalang@naver.com</a>
+    </div>
+
+    <div class="site-foot">
+      <span>박정은 — 시각·웹 디자이너</span>
+      <span class="latin">PORTFOLIO · 2026</span>
+      <span class="latin">VERMUE — AZELAIC CLEAR LINE</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대 보기" hidden>
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="닫기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="이전 이미지">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+  </button>
+  <figure class="lb-figure">
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <figcaption class="lb-cap"><span id="lbCaption"></span><span class="lb-count" id="lbCount"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="다음 이미지">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg>
+  </button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- header state ---------- */
+  var header = document.querySelector('.site-header');
+  var onScroll = function () {
+    header.classList.toggle('scrolled', window.scrollY > 8);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- mobile nav ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  var closeNav = function () {
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', '메뉴 열기');
+  };
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeNav();
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 980) closeNav();
+  });
+
+  /* ---------- lightbox ---------- */
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCaption = document.getElementById('lbCaption');
+  var lbCount = document.getElementById('lbCount');
+  var lbPrev = document.getElementById('lbPrev');
+  var lbNext = document.getElementById('lbNext');
+  var lbClose = document.getElementById('lbClose');
+  var groups = {};
+  var current = { items: [], index: 0 };
+  var lastFocus = null;
+
+  // every zoomable trigger: buttons with data-gallery, plus the hero button
+  var triggers = Array.prototype.slice.call(document.querySelectorAll('[data-gallery]'));
+  triggers.forEach(function (el) {
+    var g = el.getAttribute('data-gallery');
+    (groups[g] = groups[g] || []).push(el);
+  });
+
+  function render() {
+    var el = current.items[current.index];
+    if (!el) return;
+    var img = el.querySelector('img');
+    var caption = el.getAttribute('data-caption') || (img ? img.alt : '');
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt || caption;
+    lbCaption.textContent = caption;
+    var n = current.items.length;
+    lbCount.textContent = (n > 1 ? pad(current.index + 1) + ' / ' + pad(n) : '');
+    lbPrev.hidden = n < 2;
+    lbNext.hidden = n < 2;
+    // preload neighbours
+    if (n > 1) {
+      [current.index - 1, current.index + 1].forEach(function (i) {
+        var nb = current.items[(i + n) % n];
+        if (nb) {
+          var ni = nb.querySelector('img');
+          if (ni) { var pre = new Image(); pre.src = ni.currentSrc || ni.src; }
+        }
+      });
+    }
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function openLightbox(groupName, trigger) {
+    current.items = groups[groupName] || [trigger];
+    current.index = Math.max(0, current.items.indexOf(trigger));
+    lastFocus = trigger;
+    render();
+    lightbox.hidden = false;
+    document.body.classList.add('lb-open');
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lightbox.hidden = true;
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  function step(delta) {
+    var n = current.items.length;
+    if (n < 2) return;
+    current.index = (current.index + delta + n) % n;
+    render();
+  }
+
+  triggers.forEach(function (el) {
+    el.addEventListener('click', function () {
+      openLightbox(el.getAttribute('data-gallery'), el);
+    });
+  });
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', function () { step(-1); });
+  lbNext.addEventListener('click', function () { step(1); });
+  lightbox.addEventListener('click', function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') { closeLightbox(); }
+    else if (e.key === 'ArrowLeft') { step(-1); }
+    else if (e.key === 'ArrowRight') { step(1); }
+    else if (e.key === 'Tab') {
+      // keep focus inside the dialog
+      var focusables = [lbClose, lbPrev, lbNext].filter(function (b) { return !b.hidden; });
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // touch swipe on the lightbox figure
+  var touchX = null, touchY = null;
+  lightbox.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    touchX = e.touches[0].clientX; touchY = e.touches[0].clientY;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    touchX = touchY = null;
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
