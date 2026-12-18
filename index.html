@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>박정은 — 시각·웹 디자이너 포트폴리오 | VERMUE</title>
-<meta name="description" content="시각·웹 디자이너 박정은의 포트폴리오. 가상 뷰티 브랜드 VERMUE 아젤라익 클리어 라인 상세페이지 14컷, 시즌 캠페인, 해외 현지화(Amazon US · Qoo10 JP), SNS 에셋과 KTH 올레tv · 퓨처로봇 작업을 담았습니다.">
+<meta name="description" content="시각·웹 디자이너 박정은의 포트폴리오. 가상 뷰티 브랜드 VERMUE 아젤라익 클리어 라인 상세페이지 14컷, 시즌 캠페인, 해외 현지화(Amazon US · Qoo10 JP), SNS 에셋, AI 모션 비주얼 4편과 KTH 올레tv · 퓨처로봇 작업을 담았습니다.">
 <meta property="og:title" content="박정은 — 시각·웹 디자이너 포트폴리오 | VERMUE">
-<meta property="og:description" content="VERMUE 아젤라익 클리어 라인 상세페이지 14컷 · 시즌 캠페인 · Amazon US / Qoo10 JP 현지화 · SNS 에셋 · AI 워크플로">
+<meta property="og:description" content="VERMUE 아젤라익 클리어 라인 상세페이지 14컷 · 시즌 캠페인 · Amazon US / Qoo10 JP 현지화 · SNS 에셋 · AI 모션 비주얼 4편 · AI 워크플로">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/hero_ampoule.webp">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -234,6 +234,38 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
 .flow-foot{display:flex;align-items:flex-start;gap:12px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;line-height:1.7}
 .flow-foot::before{content:"";flex:0 0 8px;width:8px;height:8px;background:var(--sage);margin-top:9px}
 
+/* ---------- AI motion ---------- */
+.motion-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 20px;flex-wrap:wrap;margin-bottom:26px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.motion-head .eyebrow{display:block;margin-bottom:8px}
+.motion-head h3{font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.8vw,24px);letter-spacing:-.02em;line-height:1.4;margin:0}
+.motion-head .sec-side{padding-bottom:2px}
+.motion-head-wide{margin-top:96px}
+.motion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:stretch}
+.motion-card{display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--line)}
+.motion-media{position:relative;background:#E9E5DC;overflow:hidden}
+.motion-media video{display:block;width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;background:#E9E5DC;cursor:pointer}
+.motion-badge{position:absolute;left:12px;top:12px;padding:5px 10px;background:rgba(30,34,30,.68);color:#F7F5F1;font-family:var(--latin);font-size:11px;letter-spacing:.14em;line-height:1.4;pointer-events:none}
+.motion-toggle{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(247,245,241,.6);background:rgba(30,34,30,.66);color:#F7F5F1;display:flex;align-items:center;justify-content:center;transition:background .2s ease,border-color .2s ease}
+.motion-toggle:hover,.motion-toggle:focus-visible{background:rgba(30,34,30,.88);border-color:#F7F5F1}
+.motion-toggle svg{width:15px;height:15px}
+.motion-toggle .ic-play{display:none}
+.motion-toggle.is-paused .ic-play{display:block}
+.motion-toggle.is-paused .ic-pause{display:none}
+.motion-cap{padding:22px 24px 24px;border-top:1px solid var(--line)}
+.motion-no{display:block;font-family:var(--latin);font-size:12px;letter-spacing:.16em;color:var(--sage-deep);line-height:1.4}
+.motion-cap h3{font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:-.015em;line-height:1.5;margin:6px 0 6px}
+.motion-cap p{font-size:13.5px;color:var(--sub);line-height:1.7;margin:0}
+.motion-cap p strong{color:var(--ink);font-weight:500}
+.motion-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.motion-tags span{font-size:11.5px;letter-spacing:.05em;color:var(--sage-deep);border:1px solid rgba(124,139,111,.42);padding:3px 9px;line-height:1.5}
+.motion-wide{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,.78fr);align-items:stretch;background:var(--sage-soft)}
+.motion-wide .motion-media{background:#EDEDE2}
+.motion-wide .motion-media video{aspect-ratio:16/9;object-fit:cover;background:#EDEDE2}
+.motion-wide .motion-cap{border-top:0;border-left:1px solid rgba(124,139,111,.32);padding:34px 36px;display:flex;flex-direction:column;justify-content:center}
+.motion-wide .motion-cap h3{font-size:clamp(21px,2vw,27px);margin:10px 0 12px}
+.motion-wide .motion-cap p{font-size:14.5px;line-height:1.8;color:var(--sub)}
+.motion-wide .motion-tags{margin-top:20px}
+
 /* ---------- earlier work ---------- */
 .career-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:-26px 0 36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
 .career-item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
@@ -303,6 +335,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
   .loc-board{grid-template-columns:1fr 1fr}
   .loc-note{grid-column:1 / -1;padding-right:0}
   .loc-note .rules{max-width:560px}
+  .nav{gap:16px}
 }
 @media (max-width:980px){
   .nav{display:none}
@@ -327,6 +360,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
   .work-card{max-width:640px}
   .cuts{grid-template-columns:repeat(3,minmax(0,1fr))}
   .career-bar{grid-template-columns:1fr;gap:16px}
+  .motion-wide{grid-template-columns:1fr}
+  .motion-wide .motion-cap{border-left:0;border-top:1px solid rgba(124,139,111,.32);padding:26px 24px 28px}
 }
 @media (max-width:760px){
   .wrap{width:calc(100% - 40px)}
@@ -353,6 +388,10 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
   .loc-board{grid-template-columns:1fr}
   .sns-grid{grid-template-columns:1fr;gap:22px}
   .sns-grid .media-card{max-width:520px}
+  .motion-grid{grid-template-columns:1fr;gap:22px}
+  .motion-card{max-width:520px}
+  .motion-wide{max-width:none}
+  .motion-head-wide{margin-top:72px}
   .block + .block{margin-top:84px}
   .how-panel{padding:32px 26px 30px}
   .panel-brand{font-size:36px}
@@ -391,6 +430,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
       <a href="#profile">프로필</a>
       <a href="#project">상세페이지 14컷</a>
       <a href="#campaign">캠페인 · 현지화 · SNS</a>
+      <a href="#motion">AI 모션</a>
       <a href="#workflow">AI 워크플로</a>
       <a href="#earlier">기존 작업</a>
       <a class="nav-cta" href="#contact">연락하기</a>
@@ -790,12 +830,129 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
   </div>
 </section>
 
+<!-- ================= 4. AI MOTION ================= -->
+<section class="section" id="motion">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-meta"><span class="eyebrow">AI MOTION · 4 FILMS</span><span class="sec-no">04</span></div>
+        <h2 class="sec-title">AI 모션 비주얼 — <em>제형과 빛을 5초 영상으로</em></h2>
+        <p class="sec-lead">상세페이지와 캠페인 이미지를 5초 영상으로 확장했습니다. 3:4 세로형 3편은 릴스·메타 광고 소재로, 16:9 가로형 1편은 와이드 배너·범퍼로 쓰는 무음 루프 영상입니다.</p>
+      </div>
+      <span class="sec-side">4 FILMS · 5S LOOP</span>
+    </div>
+
+    <div class="motion-head">
+      <div>
+        <span class="eyebrow">PORTRAIT · 3:4</span>
+        <h3>세로형 모션 3편 — 릴스 · 메타 광고 소재</h3>
+      </div>
+      <span class="sec-side">540 × 720 · 5s</span>
+    </div>
+
+    <div class="motion-grid">
+      <!-- M-01 hero motion -->
+      <article class="motion-card">
+        <div class="motion-media">
+          <video class="motion-video" autoplay loop muted playsinline preload="metadata" width="540" height="720" aria-label="히어로 모션 — 햇살과 그림자가 스치는 VERMUE 앰플 병">
+            <source src="assets/videos/motion_hero.mp4" type="video/mp4">
+          </video>
+          <span class="motion-badge">3:4 · 5s</span>
+          <button type="button" class="motion-toggle" aria-label="히어로 모션 일시정지">
+            <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          </button>
+        </div>
+        <div class="motion-cap">
+          <span class="motion-no">M-01</span>
+          <h3>히어로 모션</h3>
+          <p>햇살과 그림자가 창가를 흐르는 앰플 병 히어로 컷. 상단 카피 “오후의 번들거림까지 가볍게 정돈하는 한 방울” 포함. <strong>릴스 · 메타 광고 소재용 5s.</strong></p>
+          <div class="motion-tags"><span>3:4 세로형</span><span>릴스 · 메타 광고</span><span>무음 루프</span></div>
+        </div>
+      </article>
+
+      <!-- M-02 ampoule texture motion -->
+      <article class="motion-card">
+        <div class="motion-media">
+          <video class="motion-video" autoplay loop muted playsinline preload="metadata" width="540" height="720" aria-label="제품·제형 모션 — 누운 앰플 병 아래로 세럼이 퍼지는 컷">
+            <source src="assets/videos/motion_ampoule.mp4" type="video/mp4">
+          </video>
+          <span class="motion-badge">3:4 · 5s</span>
+          <button type="button" class="motion-toggle" aria-label="제품·제형 모션 일시정지">
+            <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          </button>
+        </div>
+        <div class="motion-cap">
+          <span class="motion-no">M-02</span>
+          <h3>제품 · 제형 모션</h3>
+          <p>누운 앰플 병 아래로 투명한 세럼이 퍼지고 물방울이 맺히는 제형 컷. <strong>릴스 · 상세페이지 모션 소재용 5s.</strong></p>
+          <div class="motion-tags"><span>3:4 세로형</span><span>제형 · 텍스처</span><span>무음 루프</span></div>
+        </div>
+      </article>
+
+      <!-- M-03 holiday snow globe motion -->
+      <article class="motion-card">
+        <div class="motion-media">
+          <video class="motion-video" autoplay loop muted playsinline preload="metadata" width="540" height="720" aria-label="홀리데이 스노우볼 — 스노우볼 안 VERMUE 3종 라인업 모션">
+            <source src="assets/videos/motion_holiday.mp4" type="video/mp4">
+          </video>
+          <span class="motion-badge">3:4 · 5s</span>
+          <button type="button" class="motion-toggle" aria-label="홀리데이 스노우볼 모션 일시정지">
+            <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          </button>
+        </div>
+        <div class="motion-cap">
+          <span class="motion-no">M-03</span>
+          <h3>홀리데이 스노우볼</h3>
+          <p>스노우볼 안 3종 라인업과 눈송이가 잔잔히 흔들리는 시즌 컷. <strong>시즌 캠페인 · SNS 숏폼 소재용 5s.</strong></p>
+          <div class="motion-tags"><span>3:4 세로형</span><span>시즌 캠페인</span><span>무음 루프</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="motion-head motion-head-wide">
+      <div>
+        <span class="eyebrow">WIDE · 16:9</span>
+        <h3>가로형 모션 — 병풀 워터리 텍스처 매크로</h3>
+      </div>
+      <span class="sec-side">1280 × 720 · 5s</span>
+    </div>
+
+    <!-- M-04 cica watery macro motion -->
+    <article class="motion-card motion-wide">
+      <div class="motion-media">
+        <video class="motion-video" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="병풀 워터리 텍스처 매크로 — 병풀 잎 위로 워터리 세럼 물결이 퍼지는 가로형 모션">
+          <source src="assets/videos/motion_cica_wide.mp4" type="video/mp4">
+        </video>
+        <span class="motion-badge">16:9 · 5s</span>
+        <button type="button" class="motion-toggle" aria-label="병풀 워터리 텍스처 매크로 일시정지">
+          <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        </button>
+      </div>
+      <div class="motion-cap">
+        <span class="motion-no">M-04 · WIDE</span>
+        <h3>병풀 워터리<br>텍스처 매크로</h3>
+        <p>병풀 잎 위로 워터리 세럼의 물결이 퍼지는 매크로 컷. 16:9 가로 비율로 유튜브 범퍼·와이드 배너·상세페이지 상단 모션에 쓰는 <strong>무음 루프 5s.</strong></p>
+        <div class="motion-tags"><span>16:9 가로형</span><span>와이드 배너 · 범퍼</span><span>1280 × 720</span></div>
+      </div>
+    </article>
+
+    <div class="note-bar">
+      <span>4편 모두 무음 자동재생 루프(H.264 MP4) · 영상 우측 하단 버튼으로 재생·일시정지</span>
+      <span class="brand-note">VERMUE — AI MOTION</span>
+    </div>
+  </div>
+</section>
+
 <!-- ================= 5. AI WORKFLOW ================= -->
 <section class="section" id="workflow">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-meta"><span class="eyebrow">AI WORKFLOW</span><span class="sec-no">04</span></div>
+        <div class="sec-meta"><span class="eyebrow">AI WORKFLOW</span><span class="sec-no">05</span></div>
         <h2 class="sec-title">AI 워크플로 — <em>생성보다 판단이 중요했습니다</em></h2>
       </div>
       <span class="sec-side">PROCESS &amp; JUDGMENT</span>
@@ -837,12 +994,12 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
   </div>
 </section>
 
-<!-- ================= 6. EARLIER WORK ================= -->
+<!-- ================= 7. EARLIER WORK ================= -->
 <section class="section" id="earlier">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-meta"><span class="eyebrow">EARLIER WORK · 2011 — 2018</span><span class="sec-no">05</span></div>
+        <div class="sec-meta"><span class="eyebrow">EARLIER WORK · 2011 — 2018</span><span class="sec-no">06</span></div>
         <h2 class="sec-title">기존 작업 — KTH 올레tv · <em>퓨처로봇</em></h2>
         <p class="sec-lead">TV 편성 화면과 이벤트 배너, 쇼핑몰 안내로봇 UI를 만들었습니다. 화면이 놓이는 크기와 정보 순서를 먼저 정하고 그리는 방식은, 지금 베르뮤 상세페이지 작업도 같습니다.</p>
       </div>
@@ -931,12 +1088,12 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
 
 </main>
 
-<!-- ================= 7. HOW WE WORK / CONTACT ================= -->
+<!-- ================= 8. HOW WE WORK / CONTACT ================= -->
 <footer class="how" id="contact">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="sec-meta"><span class="eyebrow">HOW WE WORK</span><span class="sec-no">06</span></div>
+        <div class="sec-meta"><span class="eyebrow">HOW WE WORK</span><span class="sec-no">07</span></div>
         <h2 class="sec-title">함께 일하는 <em>방식</em></h2>
       </div>
       <span class="sec-side">CONTACT</span>
@@ -1135,6 +1292,55 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cu
     if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
     touchX = touchY = null;
   }, { passive: true });
+
+  /* ---------- AI motion videos (autoplay muted loop + play/pause) ---------- */
+  var motionVideos = Array.prototype.slice.call(document.querySelectorAll('.motion-video'));
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var tryPlay = function (video) {
+    var p = video.play();
+    if (p && typeof p.catch === 'function') p.catch(function () {});
+  };
+  motionVideos.forEach(function (video) {
+    var card = video.closest('.motion-card');
+    var btn = card ? card.querySelector('.motion-toggle') : null;
+    var sync = function () {
+      if (!btn) return;
+      var isPaused = video.paused;
+      btn.classList.toggle('is-paused', isPaused);
+      btn.setAttribute('aria-label', isPaused ? '영상 재생' : '영상 일시정지');
+    };
+    var toggle = function () {
+      if (video.paused) {
+        delete video.dataset.userPaused;
+        tryPlay(video);
+      } else {
+        video.dataset.userPaused = '1';
+        video.pause();
+      }
+    };
+    video.muted = true;
+    video.addEventListener('play', sync);
+    video.addEventListener('pause', sync);
+    video.addEventListener('click', toggle);
+    if (btn) btn.addEventListener('click', toggle);
+    if (reduceMotion) {
+      video.removeAttribute('autoplay');
+      video.pause();
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            if (!reduceMotion && !video.dataset.userPaused && video.paused) tryPlay(video);
+          } else if (!video.paused) {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.25 });
+      io.observe(video);
+    }
+    sync();
+  });
 })();
 </script>
 </body>
